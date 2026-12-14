@@ -1,10 +1,12 @@
 # Hi, I'm Antonio Mendez 👋
 # About Me
-I'm a Cybersecurity student with a growing foundation in network security, Linux administration, vulnerability assessment, and incident response.
+I'm a Cybersecurity student with a technical foundation in IT support, networking, Linux administration, system troubleshooting, and information security.
 
-This GitHub portfolio showcases hands-on cybersecurity projects, home labs, network designs, and technical research that reflect my ongoing journey in defensive security and systems administration.
+This GitHub portfolio showcases hands-on home labs, network infrastructure designs, cybersecurity assessments, and technical documentation.
 
-Through Cisco Networking Academy coursework, Linux and SQL training, and practical security projects, I'm continually developing skills in problem-solving, risk assessment, network administration, and secure infrastructure design.
+Through academic coursework and practical projects, I am developing the technical, analytical, and problem-solving skills needed to support secure and reliable IT environments.
+
+I am currently seeking entry-level opportunities in IT support, Help Desk, Data Center Operations, and Cybersecurity.
 
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
